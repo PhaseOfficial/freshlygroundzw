@@ -4,7 +4,8 @@
 
 @layer base {
   body {
-    @apply bg-background text-on-surface font-body;
+    background-color: theme('colors.site-background');
+    @apply text-on-surface font-body;
     min-height: max(884px, 100dvh);
   }
 }

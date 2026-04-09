@@ -1,4 +1,4 @@
-const CLICK_SOUND_URL = 'https://www.soundjay.com/buttons_c2026/sounds/button-22.mp3';
+const CLICK_SOUND_URL = 'https://www.soundjay.com/appliances_c2026/sounds/coffee-pot-pick-up-1.mp3';
 
 let audio = null;
 

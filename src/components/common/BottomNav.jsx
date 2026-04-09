@@ -11,7 +11,7 @@ const BottomNav = () => {
   ];
 
   return (
-    <nav className="md:hidden fixed bottom-0 left-0 w-full h-20 bg-background/90 backdrop-blur-xl flex justify-around items-center px-4 pb-safe z-50 border-t border-surface-variant/30 shadow-lg">
+    <nav className="md:hidden fixed bottom-0 left-0 w-full h-20 bg-site-background/90 backdrop-blur-xl flex justify-around items-center px-4 pb-safe z-50 border-t border-surface-variant/30 shadow-lg">
       {navItems.map((item) => {
         const isActive = location.pathname === item.path;
         return (

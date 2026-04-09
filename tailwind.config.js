@@ -20,7 +20,7 @@ export default {
         "on-error": "#ffffff",
         "error-container": "#ffdad6",
         "on-error-container": "#410002",
-        "background": "#ffffff",
+        "site-background": "#ffffff",
         "on-background": "#201a18",
         "surface": "#fff8f6",
         "on-surface": "#201a18",
@@ -45,6 +45,9 @@ export default {
         label: ["Be Vietnam Pro", "sans-serif"],
         script: ["Homemade Apple", "cursive"],
         handwritten: ["Caveat", "cursive"],
+      },
+      animation: {
+        'spin-slow': 'spin 8s linear infinite',
       },
       borderRadius: {
         "DEFAULT": "0.25rem",

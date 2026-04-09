@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import { FaCookieBite } from "react-icons/fa";
 
 const CookieConsent = () => {
   const [visible, setVisible] = useState(false);
@@ -34,33 +33,39 @@ const CookieConsent = () => {
       {showIcon && !visible && (
         <div
           onClick={reopenMessage}
-          className="fixed bottom-24 left-6 bg-primary text-oat p-3 border-2 border-primary shadow-[4px_4px_0px_0px_#543D28] cursor-pointer hover:-translate-y-1 z-50 transition-all active:scale-95"
-          title="Manage Cookie Settings"
+          className="fixed bottom-24 left-6 bg-primary text-on-primary p-3 rounded-full cursor-pointer hover:-translate-y-1 z-50 transition-all active:scale-95 shadow-lg flex items-center justify-center group"
+          title="Cookie Settings"
         >
-          <FaCookieBite size={22} />
+          <span className="material-symbols-outlined group-hover:rotate-12 transition-transform">cookie</span>
         </div>
       )}
 
       {/* Consent Box */}
       {visible && (
-        <div className="fixed bottom-24 left-1/2 transform -translate-x-1/2 bg-oat text-primary p-6 border-4 border-primary w-[90%] max-w-md z-50 animate-fadeIn shadow-[12px_12px_0px_0px_rgba(27,27,27,0.3)]">
-          <p className="font-headline font-bold text-sm mb-4 uppercase tracking-tighter">
-            THE ARCHIVE USES COOKIES TO RECORD YOUR JOURNEY. (ACTUALLY, JUST TO IMPROVE YOUR EXPERIENCE).
+        <div className="fixed bottom-24 left-1/2 transform -translate-x-1/2 bg-white text-on-surface p-8 border-b-8 border-r-8 border-surface-container w-[90%] max-w-sm z-50 animate-fadeIn shadow-2xl rounded-2xl relative overflow-hidden">
+          {/* Decorative doodle in box */}
+          <div className="absolute top-2 right-2 opacity-5 pointer-events-none">
+            <span className="material-symbols-outlined text-6xl">cookie</span>
+          </div>
+
+          <span className="font-handwritten text-tertiary text-xl mb-2 block -rotate-2">Freshly Baked!</span>
+          <p className="font-headline font-black text-lg mb-6 uppercase tracking-tight leading-tight">
+            We use a few cookies to make your visit extra sweet.
           </p>
 
-          <div className="flex justify-center gap-4">
-            <button
-              onClick={handleDecline}
-              className="anti-button border-4 border-primary px-6 py-2 font-headline font-bold text-xs uppercase tracking-widest hover:bg-archive-brown hover:text-oat transition-all active:translate-y-1"
-            >
-              DECLINE
-            </button>
-
+          <div className="flex flex-col gap-3">
             <button
               onClick={handleAccept}
-              className="anti-button bg-primary text-oat px-6 py-2 font-headline font-bold text-xs uppercase tracking-widest shadow-[4px_4px_0px_0px_#543D28] hover:bg-archive-brown transition-all active:translate-y-1"
+              className="sketch-border bg-primary text-on-primary px-6 py-3 font-headline font-bold text-sm uppercase tracking-widest transition-all active:scale-95 shadow-md"
             >
-              ACCEPT
+              Sounds Good
+            </button>
+            
+            <button
+              onClick={handleDecline}
+              className="text-on-surface/40 hover:text-primary px-6 py-2 font-headline font-bold text-[10px] uppercase tracking-[0.2em] transition-all"
+            >
+              No thanks
             </button>
           </div>
         </div>

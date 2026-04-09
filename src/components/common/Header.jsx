@@ -1,12 +1,18 @@
 import { Link } from "react-router-dom";
+import logo from "../../assets/brown logo.jpg";
 
 const Header = () => {
   return (
-    <header className="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-surface-variant/30 transition-all duration-300">
+    <header className="fixed top-0 w-full z-50 bg-site-background/80 backdrop-blur-md border-b border-surface-variant/30 transition-all duration-300">
       <div className="flex justify-between items-center px-6 h-16 w-full max-w-7xl mx-auto">
-        <div className="flex items-center gap-4">
-          <Link to="/" className="text-2xl font-black text-primary italic font-headline tracking-tight uppercase">
-            Freshly Ground
+        <div className="flex items-center gap-3">
+          <Link to="/" className="flex items-center gap-3 group">
+            <div className="w-10 h-10 overflow-hidden rounded-full border border-primary/20 transition-transform duration-500 group-hover:rotate-[360deg]">
+              <img src={logo} alt="Freshly Ground Logo" className="w-full h-full object-cover" />
+            </div>
+            <h1 className="text-xl md:text-2xl font-black text-primary italic font-headline tracking-tight uppercase">
+              Freshly Ground
+            </h1>
           </Link>
         </div>
 
